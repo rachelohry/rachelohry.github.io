@@ -1,71 +1,364 @@
 ---
-layout: home
-title: Rachel RY Oh 
-subtitle: Bridging science and action to conserve nature and improve human health.
+layout: page
+title: Rachel RY Oh
+subtitle: Nature × People × Health & Wellbeing
+permalink: /
 ---
 
-<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
-<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
-<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
-<link rel="manifest" href="/site.webmanifest">
+<style>
+/* Homepage styling */
+.homepage {
+  color: #3D423E;
+  font-family: Arial, sans-serif;
+  line-height: 1.75;
+}
 
-<div class="text-left">
-  <h2><strong>Research Expertise and Contributions</strong></h2>
-  <p>
-    I am an interdisciplinary scientist dedicated to investigating the intertwined crises of biodiversity loss, climate change, and deteriorating human health. 
-    I employ a transdisciplinary lens and mixed methods to bridge nature and human perspectives. Broadly, my projects aim to:
-  </p>
-  <ul>
-    <li>Examine how human health is impacted by climate change and biodiversity loss</li>
-    <li>Understand how nature is changing due to human actions</li>
-    <li>Develop effective and equitable solutions that secure positive outcomes for nature and people</li>
-  </ul>
-  <br>
+.homepage h2 {
+  color: #284B3A;
+  font-size: 1.8rem;
+  margin: 45px 0 18px;
+}
 
-  <h2><strong>Global Experience and Interdisciplinary Perspective</strong></h2>
-  <p>
-    Having worked in Asia, Australia, and Europe, I bring a global perspective to research and teaching. 
-    My research bridges diverse sociocultural and environmental contexts. In Southeast Asia and Pacific Islands, I have co-developed ecological forest restoration techniques with local communities 
-    (<a href="http://dx.doi.org/10.1016/j.ecoleng.2016.12.021" target="_blank">Oh et al., 2017, Ecological Engineering</a>). In Europe, I led projects evaluating how nature-based solutions impact human health through reducing urban heat stress 
-    (<a href="https://doi.org/10.1111/gcb.16419" target="_blank">Gillerot et al., Global Change Biology</a>).
-    I have also demonstrated that different nature experiences benefit different health outcomes depending on the community. 
-    For example, engaging in biodiversity citizen science can reduce stress and anxiety but not depressive symptoms 
-    (<a href="https://doi.org/10.3389/fenvs.2025.1461601" target="_blank">Oh et al., Frontiers in Environmental Science</a>).
-  </p>
-  <p>
-    My multilingual capabilities and cross-cultural background have strengthened my ability to work across diverse populations and academic contexts.
-  </p>
-  <figure style="max-width: 800px; margin-bottom: 12px;">
-    <img src="https://raw.githubusercontent.com/rachelohry/rachelohry.github.io/master/assets/img/ecosystems_people.jpg" style="width: 100%; height: auto;">
-    <figcaption style="font-size: 0.75em; color: #555; text-align: center; margin-top: 4px;">
-      Snapshots from the field: Sometimes research means pottering through Southeast Asia’s mangroves, baking in the Australian desert, or pretending not to get lost in a European forest. 
-    </figcaption>
-  </figure>
-  <br>
+.homepage h3 {
+  color: #284B3A;
+}
 
-  <h2><strong>Track Record of Collaboration and Impact</strong></h2>
-  <p>
-    My research has been cited in policy documents by the Singapore Government, the World Bank, and the United Nations, reflecting its local-to-global relevance. 
-    I was recently awarded the <a href="https://gfoe.org/en/gfoe-awards/gfoe-prize" target="_blank">Gfö Prize by the Ecological Society of Germany</a>, Austria and Switzerland, 
-    recognizing my scientific achievements, leadership, and dedication to mentoring young researchers.
-  </p>
-  <p>
-    I currently serve as an Associate Editor for <a href="https://besjournals.onlinelibrary.wiley.com/journal/25758314" target="_blank">People and Nature</a>, and I am committed to fostering diversity and inclusion in academia 
-    (<a href="https://doi.org/10.1111/cobi.14325" target="_blank">Valdez et al., 2024</a>).
-  </p>
-  <br>
+/* Main introduction */
+.home-intro {
+  text-align: center;
+  padding: 10px 0 25px;
+}
 
-  <h2><strong>I'm Only Human ;)</strong></h2>
-  <p>
-    My life extends beyond my office door. I love to travel, especially to remote ecosystems where I can experience nature on the edge, and biodiversity up close. 
-    So don’t be surprised if my out-of-office reply includes a GPS coordinate!
-    That said, I’m equally content being a couch potato with a great book or fiddling with some craft or upcycling project. <em>Balance, after all, is a science too.</em>
+.home-intro h2 {
+  font-size: clamp(1.8rem, 4vw, 2.7rem);
+  line-height: 1.2;
+  margin: 15px 0 20px;
+}
 
-      <figure style="max-width: 800px; margin-bottom: 12px;">
-    <img src="https://raw.githubusercontent.com/rachelohry/rachelohry.github.io/master/assets/img/wolverine.jpg" style="width: 100%; height: auto;">
-    <figcaption style="font-size: 0.75em; color: #555; text-align: center; margin-top: 4px;">
-      One of my happiest moments — observing a wolverine forage in the wild. Spotting one is incredibly rare, and I still can't believe we were lucky enough to witness it! Photo credit: Benjamin Oh
-    </figcaption>
-  </figure>
-  </p>
+.home-kicker {
+  color: #6D896B;
+  font-size: 0.85rem;
+  font-weight: bold;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+}
+
+.home-lead {
+  font-size: 1.15rem;
+  line-height: 1.8;
+  max-width: 750px;
+  margin: 0 auto 25px;
+}
+
+/* Buttons */
+.home-button {
+  display: inline-block;
+  background: #284B3A;
+  color: white !important;
+  padding: 12px 22px;
+  margin: 6px;
+  border-radius: 5px;
+  text-decoration: none !important;
+  font-weight: bold;
+}
+
+.home-button:hover {
+  background: #376B50;
+}
+
+.home-button-outline {
+  background: transparent;
+  color: #284B3A !important;
+  border: 1px solid #284B3A;
+}
+
+/* Main photograph */
+.home-hero {
+  margin: 30px 0 40px;
+}
+
+.home-hero img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  display: block;
+}
+
+.home-caption {
+  font-size: 0.85rem;
+  color: #777;
+  text-align: center;
+  margin-top: 10px;
+}
+
+/* Research cards */
+.home-research-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+  margin: 25px 0 35px;
+}
+
+.home-research-card {
+  background: #EDF2EA;
+  padding: 22px;
+  border-radius: 8px;
+  border-top: 4px solid #6D896B;
+}
+
+.home-research-card h3 {
+  font-size: 1.15rem;
+  margin-top: 0;
+}
+
+.home-research-card p {
+  font-size: 0.95rem;
+}
+
+/* Impact section */
+.home-impact {
+  background: #F1F4EE;
+  padding: 30px;
+  border-radius: 8px;
+  margin: 35px 0;
+}
+
+/* Invitation section */
+.home-invitation {
+  background: #E5EDE3;
+  padding: 30px;
+  border-radius: 8px;
+  text-align: center;
+  margin: 40px 0 20px;
+}
+
+/* Mobile layout */
+@media (max-width: 768px) {
+  .home-research-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .home-research-card,
+  .home-impact,
+  .home-invitation {
+    padding: 20px;
+  }
+}
+</style>
+
+<div class="homepage">
+
+  <!-- SECTION 1: INTRODUCTION -->
+
+  <section class="home-intro">
+
+    <div class="home-kicker">
+      Nature × People × Health & Wellbeing
+    </div>
+
+    <h2>
+      Connecting Nature, People and Human Health & Wellbeing
+    </h2>
+
+    <p class="home-lead">
+      Understanding how environmental changes shape
+      human health and wellbeing, and how people can
+      shape a healthier future for nature.
+    </p>
+
+    <p>
+      Based at the National University of Singapore,
+      my team and I conduct interdisciplinary research
+      that integrate ecological and human perspectives to
+      inform effective and equitable solutions.
+    </p>
+
+    <a class="home-button"
+       href="{{ '/research/' | relative_url }}">
+       Explore Our Research
+    </a>
+
+    <a class="home-button home-button-outline"
+       href="{{ '/contact/' | relative_url }}">
+       Collaborate With Us
+    </a>
+
+  </section>
+
+
+  <!-- SECTION 2: FIELDWORK PHOTOGRAPH -->
+
+  <div class="home-hero">
+
+    <img
+      src="{{ '/assets/img/Malaysia.jpg' | relative_url }}"
+      alt="Research fieldwork across diverse ecosystems">
+
+    <p class="home-caption">
+      Exploring the connections between ecosystems and human health, amidst environmental change.
+    </p>
+
+  </div>
+
+
+  <!-- SECTION 3: RESEARCH THEMES -->
+
+  <section>
+
+    <h2>What We Study</h2>
+
+    <p>
+      Our research investigates the reciprocal
+      relationships between ecological systems
+      and human societies. We focus on three
+      interconnected areas.
+    </p>
+
+    <div class="home-research-grid">
+
+      <div class="home-research-card">
+        <h3>Environmental Change & Human Health</h3>
+
+        <p>
+          How do biodiversity, ecosystem conditions
+          and environmental exposures influence
+          human health and wellbeing?
+        </p>
+
+        <p>
+          Biodiversity, urban heat,
+          environmental exposures, disease
+          ecology and mental heath & wellbeing.
+        </p>
+      </div>
+
+      <div class="home-research-card">
+        <h3>Human–Nature Interactions & Conservation</h3>
+
+        <p>
+          How do people's experiences, values
+          and behaviours shape their relationships
+          with nature and outcomes for biodiversity?
+        </p>
+
+        <p>
+          Nature experiences, conservation psychology,
+          citizen science, human–wildlife interactions
+          and environmental behaviour.
+        </p>
+      </div>
+
+      <div class="home-research-card">
+        <h3>Solutions for People & Nature</h3>
+
+        <p>
+          How can scientific evidence inform
+          effective and equitable strategies
+          that benefit both nature and people?
+        </p>
+
+        <p>
+          Nature-based solutions, urban nature
+          planning, ecosystem restoration,
+          conservation decision-making and policy.
+        </p>
+      </div>
+
+    </div>
+
+    <a class="home-button"
+       href="{{ '/research/' | relative_url }}">
+       Discover Our Projects
+    </a>
+
+  </section>
+
+
+  <!-- SECTION 4: RESEARCH IMPACT -->
+
+  <section class="home-impact">
+
+    <h2>From Science to Action</h2>
+
+    <p>
+      We work across disciplines, countries and
+      sectors to connect scientific evidence
+      with real-world decisions.
+    </p>
+
+    <p>
+      Our research has informed policy documents
+      by the Singapore Government, World Bank
+      and United Nations, and our collaborations
+      span Asia, Australia and Europe.
+    </p>
+
+    <p>
+      Through partnerships with researchers,
+      communities, practitioners and policymakers,
+      we seek to advance evidence-based strategies
+      that support biodiversity conservation
+      and human health and wellbeing.
+    </p>
+
+  </section>
+
+
+  <!-- SECTION 5: TEAM -->
+
+  <section>
+
+    <h2>Meet Our Team</h2>
+
+    <p>
+      Our team brings together diverse disciplinary
+      and cultural perspectives to investigate
+      challenges at the interface of nature
+      and human health.
+    </p>
+
+    <p>
+      We value intellectual curiosity, scientific
+      rigour, inclusivity, integrity and open
+      communication. We strive to create a
+      supportive research environment where
+      diverse perspectives strengthen our work.
+    </p>
+
+    <a class="home-button"
+       href="{{ '/team/' | relative_url }}">
+       Meet the Team
+    </a>
+
+  </section>
+
+
+  <!-- SECTION 6: COLLABORATION -->
+
+  <section class="home-invitation">
+
+    <h2>Let's Work Together</h2>
+
+    <p>
+      We welcome conversations with researchers,
+      prospective students, practitioners and
+      organisations interested in understanding
+      and addressing challenges at the intersection
+      of nature and human health.
+    </p>
+
+    <p>
+      Whether you have a research idea, an
+      opportunity for collaboration or an
+      interest in joining the team, we would
+      be glad to hear from you.
+    </p>
+
+    <a class="home-button"
+       href="{{ '/contact/' | relative_url }}">
+       Get in Touch
+    </a>
+
+  </section>
+
 </div>
