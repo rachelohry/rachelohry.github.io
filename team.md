@@ -100,7 +100,6 @@ Our team works across biodiversity conservation, human–nature interactions, an
      &nbsp; | &nbsp;
      <a href="https://hannahfriedrich.earth/"
      target="_blank" rel="noopener noreferrer">Website</a>
-     &nbsp; | &nbsp;
      </p>
      
    </div>
@@ -108,9 +107,9 @@ Our team works across biodiversity conservation, human–nature interactions, an
 
 <div class="team-member">
   <img class="team-photo"
-       src="{{ '/assets/img/team/LucaKehrt.JPG' | relative_url }}"
+       src="{{ '/assets/img/team/LucaKehrt.jpg' | relative_url }}"
        alt="Portrait of Luca Kehrt">
-
+  
   <div class="team-info">
     <h3>Luca Kehrt</h3>
     <div class="team-role">PhD Candidate</div>
@@ -122,19 +121,18 @@ Our team works across biodiversity conservation, human–nature interactions, an
 <p>
     <a href="LucaFalco@web.de"
      target="_blank" rel="noopener noreferrer">Email</a>
-     &nbsp; | &nbsp;
      </p>
   </div>
 </div>
 
 <div class="team-member">
   <img class="team-photo"
-       src="{{ '/assets/img/team/Irfan Khan Surattee.JPG' | relative_url }}"
+       src="{{ '/assets/img/team/Irfan Khan Surattee.jpg' | relative_url }}"
        alt="Portrait of Irfan Khan Surattee">
   
   <div class="team-info">
     <h3>Irfan Khan Surattee</h3>
-    <div class="team-role">MSc in Applied GIS</div>
+    <div class="team-role">MSc (Applied GIS)</div>
 
     <p>
       Irfan is interested in applying geospatial technologies to support forest conservation, community-based forest and resource management, and the mitigation of human-wildlife conflict. His work explores the integration of GIS and data science to enhance environmental monitoring and support evidence-based conservation management. He is currently developing an integrated wildlife operations dashboard to facilitate the spatial coordination and monitoring of wildlife surveys, maintain historical records of survey data, and establish a centralised geospatial database to support future spatial analysis and planning. Outside of work, Irfan enjoys playing video games and spending time outdoors, particularly going for walks in nature and spotting wildlife.
@@ -152,7 +150,7 @@ Our team works across biodiversity conservation, human–nature interactions, an
 
 <div class="team-member">
   <img class="team-photo"
-       src="{{ '/assets/img/team/AudreyNg.JPG' | relative_url }}"
+       src="{{ '/assets/img/team/AudreyNg.jpg' | relative_url }}"
        alt="Portrait of Audrey Ng">
   
   <div class="team-info">
@@ -167,7 +165,6 @@ Our team works across biodiversity conservation, human–nature interactions, an
     <p>
     <a href="https://www.linkedin.com/in/audrey-ng-greenfuture/"
      target="_blank" rel="noopener noreferrer">LinkedIn</a>
-     &nbsp; | &nbsp;
     </p>
      
    </div>
@@ -178,7 +175,7 @@ Our team works across biodiversity conservation, human–nature interactions, an
 
 <div class="team-member">
   <img class="team-photo"
-       src="{{ '/assets/img/team/HannahPang.JPG' | relative_url }}"
+       src="{{ '/assets/img/team/HannahPang.jpeg' | relative_url }}"
        alt="Portrait of Hannah Pang">
   
   <div class="team-info">
@@ -193,7 +190,6 @@ Our team works across biodiversity conservation, human–nature interactions, an
     <p>
     <a href="https://www.linkedin.com/in/hannah-deborah-pang/"
      target="_blank" rel="noopener noreferrer">LinkedIn</a>
-     &nbsp; | &nbsp;
     </p>
      
    </div>
@@ -206,7 +202,7 @@ Our team works across biodiversity conservation, human–nature interactions, an
   
   <div class="team-info">
     <h3>Ding Chenying | 丁晨盈</h3>
-    <div class="team-role">MSc Environmental Management | 2026 </div>
+    <div class="team-role">MSc (Environmental Management) | 2026 </div>
 
     <p>
     Chenying holds a background in environmental science and environmental management, having completed her academic training across China, Italy and Singapore. She has practical experience in microbiological research and lab experiments, as well as contributing to corporate sustainability reporting system. Her core interests lie in biodiversity conservation, carbon accounting and ESG assessment, and she is actively seeking relevant professional opportunities in these areas. In her spare time, she enjoys language learning, photography, reading and watching films and TV series. As a multilingual learner, she is fluent in Mandarin, English and Italian. 
@@ -215,7 +211,6 @@ Our team works across biodiversity conservation, human–nature interactions, an
     <p>
     <a href="https://www.linkedin.com/in/chenying-66959437b"
      target="_blank" rel="noopener noreferrer">LinkedIn</a>
-     &nbsp; | &nbsp;
     </p>
      
    </div>
@@ -223,22 +218,21 @@ Our team works across biodiversity conservation, human–nature interactions, an
 
 <div class="team-member">
   <img class="team-photo"
-       src="{{ '/assets/img/team/TriMairahPangestuti.JPG' | relative_url }}"
+       src="{{ '/assets/img/team/TriMPangestuti.JPG' | relative_url }}"
        alt="Portrait of Tri Mairah Pangestuti">
   
   <div class="team-info">
     <h3>Tri Mairah Pangestuti</h3>
-    <div class="team-role">MSc Environmental Management | 2026 </div>
+    <div class="team-role">MSc (Environmental Management) | 2026 </div>
 
     <p>
     Tri holds an MSc in Environmental Management from the National University of Singapore (NUS), focusing on the political economy of sustainability, environmental economics, resource governance, and supply chain accountability. Using empirical research alongside tools such as Power BI and Excel, her recent work explores how policy design, business incentives, and multi-actor dynamics influence real-world compliance and resource use. Alongside her academic background, she has been involved in cross-sector partnerships and educational initiatives. Away from work, she likes historical travel, diving into novels, and watching Korean dramas.
     </p>
 
     <p>
-    <a href="www.linkedin.com/in/trimairahpangestuti"
+    <a href="https://www.linkedin.com/in/trimairahpangestuti/"
      target="_blank" rel="noopener noreferrer">LinkedIn</a>
-     &nbsp; | &nbsp;
-    </p>
+     </p>
      
    </div>
 </div>
