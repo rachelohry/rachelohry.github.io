@@ -108,48 +108,137 @@ Our team works across biodiversity conservation, human–nature interactions, an
 
 <div class="team-member">
   <img class="team-photo"
-       src="{{ '/assets/img/team/student2.jpg' | relative_url }}"
-       alt="Portrait of Student Two">
+       src="{{ '/assets/img/team/LucaKehrt.JPG' | relative_url }}"
+       alt="Portrait of Luca Kehrt">
 
   <div class="team-info">
-    <h3>Student Two</h3>
-    <div class="team-role">Master's Student</div>
+    <h3>Luca Kehrt</h3>
+    <div class="team-role">PhD Candidate</div>
 
     <p>
-      Student Two studies human-wildlife interactions
-      and biodiversity conservation, with particular
-      interest in decision-making and sustainable
-      coexistence.
+    As a biologist, Luca is interested in One Health research, investigating the intersection of human, environmental and animal health. While his main focus is disease ecology and zoonotic spillover dynamics, he enjoys many other topics and is always keen to collaborate with and learn from people with diverse backgrounds and perspectives. In Germany, he completed a B.Sc. in Biological Sciences and an M.Sc. in Animal Biology and Biomedical Sciences and has experience working on international projects in Germany, Spain, Costa Rica, the Netherlands and Malaysia, involving molecular work on pathogens, but also poison frogs, ticks, flies and macaques. In his free time, he enjoys rock climbing, reading and playing guitar.
     </p>
 
-    <p>
-      <a href="mailto:student2@example.com">Email</a>
-    </p>
+<p>
+    <a href="LucaFalco@web.de"
+     target="_blank" rel="noopener noreferrer">Email</a>
+     &nbsp; | &nbsp;
+     </p>
   </div>
 </div>
+
+<div class="team-member">
+  <img class="team-photo"
+       src="{{ '/assets/img/team/Irfan Khan Surattee.JPG' | relative_url }}"
+       alt="Portrait of Irfan Khan Surattee">
+  
+  <div class="team-info">
+    <h3>Irfan Khan Surattee</h3>
+    <div class="team-role">MSc in Applied GIS</div>
+
+    <p>
+      Irfan is interested in applying geospatial technologies to support forest conservation, community-based forest and resource management, and the mitigation of human-wildlife conflict. His work explores the integration of GIS and data science to enhance environmental monitoring and support evidence-based conservation management. He is currently developing an integrated wildlife operations dashboard to facilitate the spatial coordination and monitoring of wildlife surveys, maintain historical records of survey data, and establish a centralised geospatial database to support future spatial analysis and planning. Outside of work, Irfan enjoys playing video games and spending time outdoors, particularly going for walks in nature and spotting wildlife.
+
+    </p>
+
+    <p>
+    <a href="mailto:irfanks@u.nus.edu"
+     target="_blank" rel="noopener noreferrer">Email</a>
+     &nbsp; | &nbsp;
+    </p>
+     
+   </div>
+</div>
+
+<div class="team-member">
+  <img class="team-photo"
+       src="{{ '/assets/img/team/AudreyNg.JPG' | relative_url }}"
+       alt="Portrait of Audrey Ng">
+  
+  <div class="team-info">
+    <h3>Audrey Ng</h3>
+    <div class="team-role">Undergraduate</div>
+
+    <p>
+      Audrey is a final-year Environmental Studies student minoring in Entrepreneurship at the National University of Singapore. Her final year Honours Thesis explores coral and knowledge exchange networks among marine reef-keeping hobbyists in Singapore, examining the social factors shaping these exchanges. Having kept fish since the age of seven, she has developed a deep passion for aquatic ecosystems and marine husbandry, alongside a growing interest in the potential of the fishkeeping hobby to contribute to conservation efforts. Her love for fish extends beyond the aquarium to the dinner table, inspiring her interest in strengthening Singapore’s local aquaculture industry and contributing to the nation’s food security. When not tinkering with her fish tank, Audrey enjoys running and playing basketball.
+
+    </p>
+
+    <p>
+    <a href="https://www.linkedin.com/in/audrey-ng-greenfuture/"
+     target="_blank" rel="noopener noreferrer">LinkedIn</a>
+     &nbsp; | &nbsp;
+    </p>
+     
+   </div>
+</div>
+
 
 ## Former Members
 
 <div class="team-member">
   <img class="team-photo"
-       src="{{ '/assets/img/team/alumnus1.jpg' | relative_url }}"
-       alt="Portrait of Former Student One">
-
+       src="{{ '/assets/img/team/HannahPang.JPG' | relative_url }}"
+       alt="Portrait of Hannah Pang">
+  
   <div class="team-info">
-    <h3>Former Student One</h3>
-    <div class="team-role">
-      Former Master's Student | 2023–2025
-    </div>
+    <h3>Hannah Pang</h3>
+    <div class="team-role">Undergraduate | 2026 </div>
 
     <p>
-      Former Student One investigated the contributions
-      of urban ecosystems to human wellbeing.
-      They are now pursuing a career in environmental
-      research.
+      Hannah had studied visual arts for 6 years and harnesses her strengths in creative and critical thinking to explore her curiosity about human-nature geography. This led her to undertake an undergraduate research project investigating the vocabulary of youth climate emotions and how they are measured. She is open to exploring a wide range of topics, from environmental education to conservation, to ESG and sustainability. Her hobbies include reading, painting and sketching, and musing about the meaning of life here on Earth. Hannah is currently a final-year undergraduate student at the National University of Singapore pursuing a Bachelor’s in Environmental Studies. 
+
     </p>
 
     <p>
-      <a href="mailto:alumnus1@example.com">Email</a>
+    <a href="https://www.linkedin.com/in/hannah-deborah-pang/"
+     target="_blank" rel="noopener noreferrer">LinkedIn</a>
+     &nbsp; | &nbsp;
     </p>
-  </div>
+     
+   </div>
+</div>
+
+<div class="team-member">
+  <img class="team-photo"
+       src="{{ '/assets/img/team/DingChenYing.JPG' | relative_url }}"
+       alt="Portrait of DingChenYing">
+  
+  <div class="team-info">
+    <h3>Ding Chenying | 丁晨盈</h3>
+    <div class="team-role">MSc Environmental Management | 2026 </div>
+
+    <p>
+    Chenying holds a background in environmental science and environmental management, having completed her academic training across China, Italy and Singapore. She has practical experience in microbiological research and lab experiments, as well as contributing to corporate sustainability reporting system. Her core interests lie in biodiversity conservation, carbon accounting and ESG assessment, and she is actively seeking relevant professional opportunities in these areas. In her spare time, she enjoys language learning, photography, reading and watching films and TV series. As a multilingual learner, she is fluent in Mandarin, English and Italian. 
+    </p>
+
+    <p>
+    <a href="https://www.linkedin.com/in/chenying-66959437b"
+     target="_blank" rel="noopener noreferrer">LinkedIn</a>
+     &nbsp; | &nbsp;
+    </p>
+     
+   </div>
+</div>
+
+<div class="team-member">
+  <img class="team-photo"
+       src="{{ '/assets/img/team/TriMairahPangestuti.JPG' | relative_url }}"
+       alt="Portrait of Tri Mairah Pangestuti">
+  
+  <div class="team-info">
+    <h3>Tri Mairah Pangestuti</h3>
+    <div class="team-role">MSc Environmental Management | 2026 </div>
+
+    <p>
+    Tri holds an MSc in Environmental Management from the National University of Singapore (NUS), focusing on the political economy of sustainability, environmental economics, resource governance, and supply chain accountability. Using empirical research alongside tools such as Power BI and Excel, her recent work explores how policy design, business incentives, and multi-actor dynamics influence real-world compliance and resource use. Alongside her academic background, she has been involved in cross-sector partnerships and educational initiatives. Away from work, she likes historical travel, diving into novels, and watching Korean dramas.
+    </p>
+
+    <p>
+    <a href="www.linkedin.com/in/trimairahpangestuti"
+     target="_blank" rel="noopener noreferrer">LinkedIn</a>
+     &nbsp; | &nbsp;
+    </p>
+     
+   </div>
 </div>
