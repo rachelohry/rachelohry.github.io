@@ -127,7 +127,7 @@ Our team works across biodiversity conservation, human–nature interactions, an
 
 <div class="team-member">
   <img class="team-photo"
-       src="{{ '/assets/img/team/Irfan Khan Surattee.jpg' | relative_url }}"
+       src="{{ '/assets/img/team/IrfanKhanSurattee.jpg' | relative_url }}"
        alt="Portrait of Irfan Khan Surattee">
   
   <div class="team-info">
