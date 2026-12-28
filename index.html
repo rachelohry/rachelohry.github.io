@@ -1,12 +1,16 @@
+
 ---
 layout: page
-title: 
-subtitle: 
+title:
+subtitle:
 permalink: /
 ---
 
 <style>
-/* Homepage styling */
+/* =====================================
+   HOMEPAGE STYLING
+===================================== */
+
 .homepage {
   color: #3D423E;
   font-family: Arial, sans-serif;
@@ -23,7 +27,10 @@ permalink: /
   color: #284B3A;
 }
 
-/* Main introduction */
+/* =====================================
+   INTRODUCTION
+===================================== */
+
 .home-intro {
   text-align: center;
   padding: 10px 0 25px;
@@ -50,16 +57,32 @@ permalink: /
   margin: 0 auto 25px;
 }
 
-/* Buttons */
+/* Left-align the introductory paragraphs */
+.home-intro p {
+  text-align: left;
+}
+
+.home-intro .home-lead,
+.home-intro > p:not(.home-lead) {
+  max-width: 750px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* =====================================
+   BUTTONS
+===================================== */
+
 .home-button {
   display: inline-block;
   background: #284B3A;
-  color: white !important;
+  color: #FFFFFF !important;
   padding: 12px 22px;
   margin: 6px;
   border-radius: 5px;
   text-decoration: none !important;
   font-weight: bold;
+  transition: background 0.2s ease;
 }
 
 .home-button:hover {
@@ -72,7 +95,14 @@ permalink: /
   border: 1px solid #284B3A;
 }
 
-/* Main photograph */
+.home-button-outline:hover {
+  background: #EDF2EA;
+}
+
+/* =====================================
+   FIELDWORK PHOTOGRAPH
+===================================== */
+
 .home-hero {
   margin: 30px 0 40px;
 }
@@ -86,21 +116,23 @@ permalink: /
 
 .home-caption {
   font-size: 0.85rem;
-  color: #777;
+  color: #777777;
   text-align: center;
   margin-top: 10px;
 }
 
+/* =====================================
+   RESEARCH CARDS
+===================================== */
 
-/* Research cards */
 .home-research-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 18px;
+  gap: 20px;
+  width: 100%;
   margin: 25px 0 35px;
 }
 
-/* Individual research card */
 .home-research-card {
   background: #EDF2EA;
   padding: 0;
@@ -109,38 +141,6 @@ permalink: /
   border-top: 4px solid #6D896B;
   display: flex;
   flex-direction: column;
-}
-
-/* Photograph at the top of each card */
-.home-research-card img {
-  width: 100%;
-  height: 180px;
-  object-fit: cover;
-  object-position: center;
-  display: block;
-}
-
-/* Text area beneath photograph */
-.home-research-card-content {
-  padding: 22px;
-  flex: 1;
-}
-
-/* Research card headings */
-.home-research-card h3 {
-  font-size: 1.15rem;
-  margin-top: 0;
-  color: #284B3A;
-}
-
-/* Research card paragraphs */
-.home-research-card p {
-  font-size: 0.95rem;
-  line-height: 1.6;
-}
-
-/* Optional hover effect */
-.home-research-card {
   transition: transform 0.2s ease,
               box-shadow 0.2s ease;
 }
@@ -150,16 +150,40 @@ permalink: /
   box-shadow: 0 8px 20px rgba(40,75,58,0.12);
 }
 
-/* Mobile layout */
-@media (max-width: 768px) {
-  .home-research-grid {
-    grid-template-columns: 1fr;
-  }
+/* Research card photographs */
+.home-research-card img {
+  width: 100%;
+  height: 170px;
+  object-fit: cover;
+  object-position: center;
+  display: block;
 }
 
+/* Text area beneath photographs */
+.home-research-card-content {
+  padding: 22px;
+  flex: 1;
+  min-width: 0;
+}
 
+.home-research-card h3 {
+  font-size: 1.15rem;
+  line-height: 1.4;
+  margin-top: 0;
+  margin-bottom: 15px;
+  color: #284B3A;
+  overflow-wrap: break-word;
+}
 
-/* Impact section */
+.home-research-card p {
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+/* =====================================
+   RESEARCH IMPACT
+===================================== */
+
 .home-impact {
   background: #F1F4EE;
   padding: 30px;
@@ -167,7 +191,10 @@ permalink: /
   margin: 35px 0;
 }
 
-/* Invitation section */
+/* =====================================
+   COLLABORATION INVITATION
+===================================== */
+
 .home-invitation {
   background: #E5EDE3;
   padding: 30px;
@@ -176,35 +203,58 @@ permalink: /
   margin: 40px 0 20px;
 }
 
-/* Mobile layout */
-@media (max-width: 768px) {
+/* =====================================
+   RESPONSIVE DESIGN
+===================================== */
+
+/* Stack research cards on tablets and mobile */
+@media (max-width: 900px) {
   .home-research-grid {
     grid-template-columns: 1fr;
   }
+}
 
-  .home-research-card,
+/* Mobile adjustments */
+@media (max-width: 768px) {
+
+  .home-research-card-content {
+    padding: 20px;
+  }
+
   .home-impact,
   .home-invitation {
     padding: 20px;
   }
+
+  .home-intro h2 {
+    font-size: 1.8rem;
+  }
+
+  .home-lead {
+    font-size: 1.05rem;
+  }
+
+  .home-hero {
+    margin: 20px 0 30px;
+  }
 }
 </style>
 
+
 <div class="homepage">
 
-  <!-- SECTION 1: INTRODUCTION -->
+  <!-- =====================================
+       SECTION 1: INTRODUCTION
+  ====================================== -->
 
   <section class="home-intro">
 
-    <div class="home-kicker">
-    </div>
-
     <h2>
-      Connecting Nature, People and Human Health & Wellbeing
+      Connecting Nature, People and Human Health &amp; Wellbeing
     </h2>
 
     <p class="home-lead">
-      Understanding how environmental changes shape
+      Understanding how environmental change shapes
       human health and wellbeing, and how people can
       shape a healthier future for nature.
     </p>
@@ -212,24 +262,26 @@ permalink: /
     <p>
       Based at the National University of Singapore,
       my team and I conduct interdisciplinary research
-      that integrate ecological and human perspectives to
-      inform effective and equitable solutions.
+      that integrates ecological and human perspectives
+      to inform effective and equitable solutions.
     </p>
 
     <a class="home-button"
        href="{{ '/research/' | relative_url }}">
-       Explore Our Research
+      Explore Our Research
     </a>
 
     <a class="home-button home-button-outline"
        href="{{ '/contact/' | relative_url }}">
-       Collaborate With Us
+      Collaborate With Us
     </a>
 
   </section>
 
 
-  <!-- SECTION 2: FIELDWORK PHOTOGRAPH -->
+  <!-- =====================================
+       SECTION 2: FIELDWORK PHOTOGRAPH
+  ====================================== -->
 
   <div class="home-hero">
 
@@ -238,13 +290,17 @@ permalink: /
       alt="Research fieldwork across diverse ecosystems">
 
     <p class="home-caption">
-      Exploring the connections between ecosystems and human health, amidst environmental and social changes.
+      Exploring the connections between ecosystems
+      and human health amidst environmental
+      and social change.
     </p>
 
   </div>
 
 
-  <!-- SECTION 3: RESEARCH THEMES -->
+  <!-- =====================================
+       SECTION 3: RESEARCH THEMES
+  ====================================== -->
 
   <section>
 
@@ -259,105 +315,103 @@ permalink: /
 
     <div class="home-research-grid">
 
-      
-<div class="home-research-grid">
+      <!-- RESEARCH CARD 1 -->
+      <div class="home-research-card">
 
-  <!-- RESEARCH CARD 1 -->
-  <div class="home-research-card">
+        <img
+          src="{{ '/assets/img/Bhutan.jpg' | relative_url }}"
+          alt="Biodiversity and environmental change"
+          loading="lazy">
 
-    <img
-      src="{{ '/assets/img/Bhutan.jpg' | relative_url }}"
-      alt="Biodiversity and environmental change"
-      loading="lazy">
+        <div class="home-research-card-content">
 
-    <div class="home-research-card-content">
+          <h3>Environmental Change &amp; Human Health</h3>
 
-      <h3>Environmental Change & Human Health</h3>
+          <p>
+            How do biodiversity, ecosystem conditions
+            and environmental change influence
+            human health and wellbeing?
+          </p>
 
-      <p>
-        How do biodiversity, ecosystem conditions
-        and environmental change influence
-        human health and wellbeing?
-      </p>
+          <p>
+            Forest biodiversity, urban heat,
+            environmental exposures, disease ecology
+            and mental wellbeing.
+          </p>
 
-      <p>
-        Forest biodiversity, urban heat,
-        environmental exposures, disease ecology
-        and mental wellbeing.
-      </p>
-
-    </div>
-  </div>
+        </div>
+      </div>
 
 
-  <!-- RESEARCH CARD 2 -->
-  <div class="home-research-card">
+      <!-- RESEARCH CARD 2 -->
+      <div class="home-research-card">
 
-    <img
-      src="{{ '/assets/img/Kenya.JPG' | relative_url }}"
-      alt="People interacting with nature"
-      loading="lazy">
+        <img
+          src="{{ '/assets/img/Kenya.JPG' | relative_url }}"
+          alt="People interacting with nature"
+          loading="lazy">
 
-    <div class="home-research-card-content">
+        <div class="home-research-card-content">
 
-      <h3>Human–Nature Interactions & Conservation</h3>
+          <h3>Human–Nature Interactions &amp; Conservation</h3>
 
-      <p>
-        How do people's experiences, values and
-        behaviours shape their relationships
-        with nature and outcomes for biodiversity?
-      </p>
+          <p>
+            How do people's experiences, values and
+            behaviours shape their relationships
+            with nature and outcomes for biodiversity?
+          </p>
 
-      <p>
-        Nature experiences, conservation psychology,
-        citizen science, human–wildlife interactions
-        and environmental behaviour.
-      </p>
+          <p>
+            Nature experiences, conservation psychology,
+            citizen science, human–wildlife interactions
+            and environmental behaviour.
+          </p>
 
-    </div>
-  </div>
+        </div>
+      </div>
 
 
-  <!-- RESEARCH CARD 3 -->
-  <div class="home-research-card">
+      <!-- RESEARCH CARD 3 -->
+      <div class="home-research-card">
 
-    <img
-      src="{{ '/assets/img/SG.jpg' | relative_url }}"
-      alt="Nature-based solutions and ecological restoration"
-      loading="lazy">
+        <img
+          src="{{ '/assets/img/SG.jpg' | relative_url }}"
+          alt="Nature-based solutions and ecological restoration"
+          loading="lazy">
 
-    <div class="home-research-card-content">
+        <div class="home-research-card-content">
 
-      <h3>Solutions for People & Nature</h3>
+          <h3>Solutions for People &amp; Nature</h3>
 
-      <p>
-        How can scientific evidence inform
-        effective and equitable strategies
-        that benefit ecosystems and people?
-      </p>
+          <p>
+            How can scientific evidence inform
+            effective and equitable strategies
+            that benefit ecosystems and people?
+          </p>
 
-      <p>
-        Nature-based solutions, urban nature
-        planning, ecosystem restoration,
-        conservation decision-making and policy.
-      </p>
+          <p>
+            Nature-based solutions, urban nature
+            planning, ecosystem restoration,
+            conservation decision-making and policy.
+          </p>
 
-    </div>
-  </div>
-
-</div>
+        </div>
+      </div>
 
     </div>
+    <!-- END OF RESEARCH GRID -->
 
     <a class="home-button"
        href="{{ '/research/' | relative_url }}">
-       Discover Our Projects
+      Discover Our Projects
     </a>
 
   </section>
 
 
-  <!-- SECTION 4: RESEARCH IMPACT -->
+  <!-- =====================================
+       SECTION 4: RESEARCH IMPACT
+  ====================================== -->
 
   <section class="home-impact">
 
@@ -387,7 +441,9 @@ permalink: /
   </section>
 
 
-  <!-- SECTION 5: TEAM -->
+  <!-- =====================================
+       SECTION 5: TEAM
+  ====================================== -->
 
   <section>
 
@@ -410,22 +466,22 @@ permalink: /
 
     <a class="home-button"
        href="{{ '/team/' | relative_url }}">
-       Meet the Team
+      Meet the Team
     </a>
 
   </section>
 
 
-  <!-- SECTION 6: COLLABORATION -->
+  <!-- =====================================
+       SECTION 6: COLLABORATION
+  ====================================== -->
 
   <section class="home-invitation">
 
     <h2>Let's Work Together</h2>
 
     <p>
-      We welcome conversations with researchers,
-      prospective students, practitioners and
-      organisations interested in understanding
+      We welcome conversations with anyone interested in understanding
       and addressing challenges at the intersection
       of nature and human health.
     </p>
@@ -439,7 +495,7 @@ permalink: /
 
     <a class="home-button"
        href="{{ '/contact/' | relative_url }}">
-       Get in Touch
+      Get in Touch
     </a>
 
   </section>
