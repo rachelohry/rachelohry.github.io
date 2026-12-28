@@ -63,7 +63,7 @@ Our team works across biodiversity conservation, human–nature interactions, an
 
 <div class="team-member">
   <img class="team-photo"
-       src="{{ '/assets/img/team/HannahFriedrich.jpg' | https://www.linkedin.com/in/hannahhfriedrich/ }}"
+       src="{{ '/assets/img/team/HannahFriedrich.jpeg' | }}"
        alt="Portrait of Student One">
 
   <div class="team-info">
@@ -89,7 +89,7 @@ Our team works across biodiversity conservation, human–nature interactions, an
     </p>
 
     <p>
-      <a href="mailto:student1@example.com">Email</a>
+      <a href="https://www.linkedin.com/in/hannahhfriedrich/">LinkedIn</a>
     </p>
   </div>
 </div>
