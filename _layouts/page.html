@@ -4,66 +4,28 @@ layout: base
 
 {% include header.html type="page" %}
 
-<style>
-/* White panel behind the main content */
-.page-content-panel {
-  background-color: rgba(255, 255, 255, 0.95);
-  padding: 40px 45px;
-  border-radius: 12px;
-  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.10);
-  margin-top: 30px;
-  margin-bottom: 45px;
-}
-
-/* Comfortable spacing on tablets */
-@media (max-width: 992px) {
-  .page-content-panel {
-    padding: 30px;
-  }
-}
-
-/* Mobile-friendly layout */
-@media (max-width: 576px) {
-  .page-content-panel {
-    padding: 20px;
-    margin-top: 20px;
-    margin-bottom: 30px;
-    border-radius: 8px;
-  }
-}
-</style>
-
 <main class="{% if page.full-width %} container-fluid {% else %} container-md {% endif %}">
   <div class="row">
     <div class="{% if page.full-width %} col {% else %} col-xl-8 offset-xl-2 col-lg-10 offset-lg-1 {% endif %}">
+      {% if page.before-content %}
+        <div class="before-content">
+          {% for file in page.before-content %}
+            {% include {{ file }} %}
+          {% endfor %}
+        </div>
+      {% endif %}
 
-      <!-- White content panel begins -->
-      <div class="page-content-panel">
+      {{ content }}
 
-        {% if page.before-content %}
-          <div class="before-content">
-            {% for file in page.before-content %}
-              {% include {{ file }} %}
-            {% endfor %}
-          </div>
-        {% endif %}
+      {% if page.after-content %}
+        <div class="after-content">
+          {% for file in page.after-content %}
+            {% include {{ file }} %}
+          {% endfor %}
+        </div>
+      {% endif %}
 
-        {{ content }}
-
-        {% if page.after-content %}
-          <div class="after-content">
-            {% for file in page.after-content %}
-              {% include {{ file }} %}
-            {% endfor %}
-          </div>
-        {% endif %}
-
-        {% include comments.html %}
-
-      </div>
-      <!-- White content panel ends -->
-
+      {% include comments.html %}
     </div>
   </div>
 </main>
-
