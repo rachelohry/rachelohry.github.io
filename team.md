@@ -63,9 +63,9 @@ Our team works across biodiversity conservation, human–nature interactions, an
 
 <div class="team-member">
   <img class="team-photo"
-       src="{{ '/assets/img/team/HannahFriedrich.jpeg' | relative_url }}"
-       alt="Portrait of Student One">
-
+       src="{{ '/assets/img/team/HannahFriedrich.JPG' | relative_url }}"
+       alt="Portrait of Hannah Friedrich">
+  
   <div class="team-info">
     <h3>Hannah Friedrich</h3>
     <div class="team-role">PhD Candidate</div>
@@ -94,10 +94,13 @@ Our team works across biodiversity conservation, human–nature interactions, an
      &nbsp; | &nbsp;
      <a href="https://orcid.org/0009-0008-7390-981X"
      target="_blank" rel="noopener noreferrer">ORCiD</a>
+     &nbsp; | &nbsp;
      <a href="https://scholar.google.com/citations?user=G_9EK0gAAAAJ"
      target="_blank" rel="noopener noreferrer">Google Scholar</a>
+     &nbsp; | &nbsp;
      <a href="https://hannahfriedrich.earth/"
      target="_blank" rel="noopener noreferrer">Website</a>
+     &nbsp; | &nbsp;
      </p>
      
    </div>
