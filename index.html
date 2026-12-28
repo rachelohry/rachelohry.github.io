@@ -91,6 +91,7 @@ permalink: /
   margin-top: 10px;
 }
 
+
 /* Research cards */
 .home-research-grid {
   display: grid;
@@ -99,21 +100,64 @@ permalink: /
   margin: 25px 0 35px;
 }
 
+/* Individual research card */
 .home-research-card {
   background: #EDF2EA;
-  padding: 22px;
+  padding: 0;
   border-radius: 8px;
+  overflow: hidden;
   border-top: 4px solid #6D896B;
+  display: flex;
+  flex-direction: column;
 }
 
+/* Photograph at the top of each card */
+.home-research-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+}
+
+/* Text area beneath photograph */
+.home-research-card-content {
+  padding: 22px;
+  flex: 1;
+}
+
+/* Research card headings */
 .home-research-card h3 {
   font-size: 1.15rem;
   margin-top: 0;
+  color: #284B3A;
 }
 
+/* Research card paragraphs */
 .home-research-card p {
   font-size: 0.95rem;
+  line-height: 1.6;
 }
+
+/* Optional hover effect */
+.home-research-card {
+  transition: transform 0.2s ease,
+              box-shadow 0.2s ease;
+}
+
+.home-research-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(40,75,58,0.12);
+}
+
+/* Mobile layout */
+@media (max-width: 768px) {
+  .home-research-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+
 
 /* Impact section */
 .home-impact {
