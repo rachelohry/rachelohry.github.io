@@ -119,7 +119,7 @@ Our team works across biodiversity conservation, human–nature interactions, an
     </p>
 
 <p>
-    <a href="LucaFalco@web.de"
+    <a href="mailto:LucaFalco@web.de"
      target="_blank" rel="noopener noreferrer">Email</a>
      </p>
   </div>
@@ -142,7 +142,6 @@ Our team works across biodiversity conservation, human–nature interactions, an
     <p>
     <a href="mailto:irfanks@u.nus.edu"
      target="_blank" rel="noopener noreferrer">Email</a>
-     &nbsp; | &nbsp;
     </p>
      
    </div>
