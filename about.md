@@ -131,39 +131,17 @@ permalink: /about/
     </div>
 
     <h2>
-      Curiosity across disciplines,
-      ecosystems and cultures
+      Curiosity across ecosystems and cultures
     </h2>
 
     <p class="about-lead">
-      My research has taken me from tropical forests
-      and coastal ecosystems to urban landscapes
-      and public-health questions. Across these
-      different settings, I have become increasingly
-      interested in how environmental change shapes
-      people's lives, how human decisions transform
-      nature, and what it takes to develop solutions
-      that work for both.
-    </p>
-
-    <p>
-      I approach these questions as an interdisciplinary
-      scientist, drawing on ecology, environmental
-      science, social sciences and public health.
-      Rather than being confined to a particular
-      discipline or method, I begin with the problem
-      and bring together the perspectives and
-      approaches needed to investigate it.
-    </p>
-
-    <p>
-      Much of my work explores the connections between
-      biodiversity, ecosystem conditions, human
-      experiences and health and wellbeing. I am particularly
-      interested in how these relationships vary
-      across ecological and sociocultural contexts,
-      and how scientific evidence can inform effective,
-      equitable and locally relevant action.
+    <p> We live in a time marked by the convergence of global challenges relating to environmental change, biodiversity loss, and deteriorating human health. Rooted in complex relationships between people and nature, these interconnected challenges often involve uncertainty, competing priorities and difficult trade-offs. 
+    /p>
+    
+    <p> My research seeks to understand how environmental and biodiversity change shape human health and wellbeing, how people's experiences and decisions influence nature, and how we can develop solutions that benefit both. Working across ecosystems and societies, from tropical forests and coastal environments to urban settings, I investigate how these relationships vary across ecological and sociocultural contexts. My work is motivated by the urgency to act, and by a belief that informed and inclusive strategies can drive meaningful change for both people and the planet.
+    /p>
+    
+    <p> Rather than being constrained by disciplinary boundaries, I begin with the problem and draw on ecology, environmental science, social sciences, and public health to address it. Through interdisciplinary research and collaboration, we aim to generate scientific evidence that informs effective, equitable, and locally relevant action for people and nature.
     </p>
 
   </section>
@@ -180,8 +158,7 @@ permalink: /about/
       Snapshots from the field: sometimes research
       means pottering through Southeast Asia's
       mangroves, baking in the Australian desert,
-      or pretending not to get lost in a
-      European forest.
+      or pretending not to get lost in the temperate forests and mountains.
     </figcaption>
 
   </figure>
@@ -193,8 +170,7 @@ permalink: /about/
 
     <p>
       Working across Asia, Australia and Europe
-      has shaped how I understand environmental
-      challenges. Ecological processes matter,
+      has shaped how I understand these interconnected environmental, biodiversity and human health challenges. Biophysical processes matter,
       but so do the histories, institutions,
       values and lived experiences of the
       people who interact with nature.
@@ -202,20 +178,18 @@ permalink: /about/
 
     <p>
       In Southeast Asia and the Pacific Islands,
-      I have worked with local communities to
-      develop ecological forest restoration
-      techniques, connecting ecological knowledge
+      I have co-developed ecological forest restoration
+      techniques with local communities, connecting local knowledge
       with practical restoration challenges
       (<a href="https://doi.org/10.1016/j.ecoleng.2016.12.021"
-          target="_blank" rel="noopener noreferrer">
-          Oh et al., 2017</a>).
+          target="_blank" rel="noopener noreferrer"> Oh et al., 2017</a>).
     </p>
 
     <p>
       In Europe, I led research examining how
-      nature-based solutions can reduce urban
+      nature-based solutions can reduce human
       heat stress, helping to clarify the potential
-      of urban vegetation to moderate environmental
+      of various forest types on environmental
       conditions relevant to human health
       (<a href="https://doi.org/10.1111/gcb.16419"
           target="_blank" rel="noopener noreferrer">
@@ -223,14 +197,11 @@ permalink: /about/
     </p>
 
     <p>
-      My work has also investigated how different
-      experiences of nature relate to physical, mental and social health and
-      wellbeing. For example, our research found
-      that time in urban greenspaces was associated with reductions in
-      stress and anxiety, but not depressive
-      symptoms, while time spent on community gardening predicted stronger social cohesion and support, illustrating why the health
-      benefits of nature engagement should not
-      be treated as uniform
+      My work has demonstrated that different 
+      experiences of nature impact different physical, mental 
+      and social health outcomes, depending on context. 
+      For example, we found that time in urban greenspaces and participation in citizen science can reduce stress and anxiety, but not depressive
+      symptoms. However, time spent gardening in local communities predicted stronger social cohesion and support
       (<a href="https://doi.org/10.3389/fenvs.2025.1461601"
           target="_blank" rel="noopener noreferrer">
           Oh et al., 2025</a>).
@@ -239,10 +210,8 @@ permalink: /about/
     <p>
       Together, these experiences have reinforced
       my belief that environmental research must
-      attend to both ecological processes and
-      human contexts. They have also strengthened
-      my commitment to interdisciplinary,
-      multilingual and collaborative approaches.
+      attend to both biophysical processes and
+      human contexts.
     </p>
 
   </section>
@@ -253,18 +222,13 @@ permalink: /about/
     <h2>Connecting Science with Action</h2>
 
     <p>
-      I believe scientific research should contribute
-      not only to understanding environmental
-      challenges, but also to informing decisions
-      about how we respond.
+      I believe scientific research should also inform decisions extending beyond academia.
     </p>
 
     <p>
       My research has been cited in policy documents, for example,
       by the Singapore Government, World Bank and
-      United Nations. These connections reflect
-      the relevance of environmental evidence
-      to decisions extending beyond academia.
+      United Nations, reflecting its local-to-global relevance.
     </p>
 
     <p>
@@ -293,48 +257,6 @@ permalink: /about/
 
   </section>
 
-
-  <section>
-
-    <h2>Research, Collaboration and Mentoring</h2>
-
-    <p>
-      Good research depends on more than technical
-      expertise. It requires intellectual curiosity,
-      rigorous thinking, open communication and
-      the willingness to learn from people whose
-      experiences and perspectives differ from
-      our own.
-    </p>
-
-    <p>
-      I value research environments where people
-      feel respected and supported, while being
-      encouraged to question assumptions, develop
-      independent ideas and engage constructively
-      with criticism.
-    </p>
-
-    <p>
-      Working across disciplines and cultures has
-      taught me the importance of empathy,
-      communication and humility. These principles
-      inform how I approach collaboration and
-      mentoring, alongside my commitment to
-      scientific rigour and integrity.
-    </p>
-
-    <p>
-      I also recognise that inequalities within
-      academia can shape whose knowledge is valued
-      and whose voices are heard. I strive to make
-      my research practices and collaborations
-      more inclusive, reflective and equitable.
-    </p>
-
-  </section>
-
-
   <section>
 
     <h2>Beyond Research</h2>
@@ -344,28 +266,10 @@ permalink: /about/
       <div>
 
         <p>
-          My curiosity about nature does not end
-          when I leave the office. I love travelling,
-          particularly to remote ecosystems where
-          I am completely disconnected from modern life.
+          My life extends beyond my office door. I love to travel, especially to remote ecosystems where I can experience nature on the edge, and biodiversity up close. So don’t be surprised if my out-of-office reply includes a GPS coordinate! That said, I’m equally content being a couch potato with a great book or fiddling with some woodwork or upcycling project. <em>Balance, after all, is a science too ;) </em>
         </p>
 
-        <p>
-          One of my happiest wildlife encounters
-          was watching a wolverine forage in the
-          wild, an experience I still find difficult
-          to believe we were fortunate enough
-          to witness.
-        </p>
-
-        <p>
-          When I'm not exploring the outdoors,
-          I'm equally happy with a good book
-          or a craft or upcycling project.
-          Balance, after all, is a science too ;)
-        </p>
-
-      </div>
+        </div>
 
       <figure>
 
@@ -375,8 +279,7 @@ permalink: /about/
           loading="lazy">
 
         <figcaption class="about-caption">
-          One of my happiest wildlife encounters.
-          Photo: Benjamin Oh.
+            One of my happiest moments—observing a wolverine forage in the wild. Spotting one is incredibly rare, and I still can't believe we were lucky enough to witness it! Photo credit: Benjamin Oh.
         </figcaption>
 
       </figure>
@@ -384,7 +287,6 @@ permalink: /about/
     </div>
 
   </section>
-
 
   <div class="about-links">
 
@@ -401,20 +303,3 @@ permalink: /about/
   </div>
 
 </div>
-
-
-We live in a time marked by the convergence of global crises relating to biodiversity loss, climate change, and deteriorating human health. Rooted at the human-nature interface, these are highly-complex problems that require immediate, effective solutions.
-
-Based at the **National University of Singapore**, my team and I study how people interact with the natural world around them, and how these interactions impact outcomes related to **nature conservation, and human health**. 
-
-In these complex social-ecological systems, there are no simple solutions, and doing nothing is not an option. We conduct **interdisciplinary, multilingual research** that span urban ecology, conservation psychology, and public health disciplines. Our scientific ouputs are also translated into developing **evidence-based strategies and policies**. Our work is motivated by the urgency to act, and by a belief that informed and inclusive strategies can drive meaningful change for both people and the planet.
-
-![Sg Park](https://raw.githubusercontent.com/rachelohry/rachelohry.github.io/master/assets/img/sg_park.png)
-_An everyday urban nature experience for Singapore residents could be very biodiverse!_
-
-### Our Philosophy
-
-We are committed to fostering a nuturing research environment grounded in **inclusivity, integrity, and communication**. We emphasise the important of **respect, empathy and support** between lab members, and value **diverse voices and perspectives**.
-
-We recognise the systemic inequalities pervasive in society and within the scientific community, and will work to ensure that our research and actions contribute to meaningful progress in overcoming these challenges. We hold ourselves to the highest standards of **rigour and integrity**, while embracing continuous learning. In doing so, we aim to produce innovative and impactful research to drive meaningful change for both people and the world. 
-
