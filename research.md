@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Research 
-subtitle: Some of our projects
+subtitle: Explore our projects
 permalink: 
 ---
 
