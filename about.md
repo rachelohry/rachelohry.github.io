@@ -1,6 +1,7 @@
 ---
 layout: page
-title: About 
+title: About
+subtitle: About Rachel RY Oh
 permalink: /about/
 ---
 
@@ -140,11 +141,7 @@ permalink: /about/
 <div class="about-page">
 
   <section class="about-intro">
-
-    <div class="about-kicker">
-      About Rachel RY Oh
-    </div>
-
+  
     <h2>
       Curiosity across ecosystems and cultures
     </h2>
