@@ -57,39 +57,62 @@ Our team works across biodiversity conservation, human–nature interactions, an
     height: 130px;
   }
 }
+
+  
+/* Research Culture highlighted box */
+.team-culture {
+  background: #E3EDE0;
+  border-left: 4px solid #6D896B;
+  border-radius: 6px;
+  padding: 25px;
+  margin: 35px 0;
+}
+
+/* Research Culture heading */
+.team-culture h2 {
+  color: #284B3A;
+  margin-top: 0;
+}
+
+/* Remove extra space after final paragraph */
+.team-culture p:last-child {
+  margin-bottom: 0;
+}
+
 </style>
 
-<section style="
-  background-color: #EDF2EA;
-  padding: 28px;
-  border-radius: 8px;
-  margin: 30px 0 40px;
-">
 
-  <h2 style="color: #284B3A; margin-top: 0;">
-    Our Research Culture
-  </h2>
+<section class="team-culture">
+
+  <h2>Our Research Culture</h2>
 
   <p>
-    We strive to create a supportive research environment grounded in
-    <strong>inclusivity, integrity and open communication</strong>. We emphasise the importance of <strong>respect, empathy, and support</strong> between lab members.    We value diverse perspectives, encourage
-    intellectual curiosity and constructive dialogue,
-    and believe that rigorous science thrives when
-    people feel respected, supported and empowered
-    to contribute.
+    We strive to create a supportive research
+    environment grounded in
+    <strong>inclusivity, integrity and open
+    communication</strong>.
+    We emphasise the importance of
+    <strong>respect, empathy and mutual support</strong>
+    among team members. We value diverse perspectives,
+    encourage intellectual curiosity and constructive
+    dialogue, and believe rigorous science thrives
+    when people feel respected, supported and
+    empowered to contribute.
   </p>
 
-  <p style="margin-bottom: 0;">
+  <p>
     We recognise the systemic inequalities that
     persist within academia and society, and are
     committed to challenging these through our
-    research and actions.
-    Guided by <strong>rigour, integrity and
-    continuous learning</strong>, we aim to
-    advance meaningful science to drive meaningful change for both nature and people.
+    research and actions. Guided by
+    <strong>rigour, integrity and continuous
+    learning</strong>, we aim to advance meaningful
+    science that contributes to positive change
+    for both nature and people.
   </p>
 
 </section>
+
 
 ## Current Members
 
