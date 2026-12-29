@@ -6,7 +6,7 @@ permalink: /publications/
 ---
 
 
-My full publication list can be found via [GoogleScholar](https://scholar.google.com/citations?user=E2hr2CMAAAAJ&hl=en&oi=ao) or [ORCID ](https://orcid.org/0000-0003-2716-7727).
+<strong> My full publication list can be found via [GoogleScholar](https://scholar.google.com/citations?user=E2hr2CMAAAAJ&hl=en&oi=ao) or [ORCID ](https://orcid.org/0000-0003-2716-7727)</strong>.
 
 1. Gillerot L _et al._ (2025) Forest biodiversity and structure modulate human health benefits and risks. [Nature Sustainability](https://doi.org/10.1038/s41893-025-01547-3).
 
