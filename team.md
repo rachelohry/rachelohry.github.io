@@ -59,6 +59,38 @@ Our team works across biodiversity conservation, human–nature interactions, an
 }
 </style>
 
+<section style="
+  background-color: #EDF2EA;
+  padding: 28px;
+  border-radius: 8px;
+  margin: 30px 0 40px;
+">
+
+  <h2 style="color: #284B3A; margin-top: 0;">
+    Our Research Culture
+  </h2>
+
+  <p>
+    We strive to create a supportive research environment grounded in
+    <strong>inclusivity, integrity and open communication</strong>. We emphasise the importance of <strong>respect, empathy, and support</strong> between lab members.    We value diverse perspectives, encourage
+    intellectual curiosity and constructive dialogue,
+    and believe that rigorous science thrives when
+    people feel respected, supported and empowered
+    to contribute.
+  </p>
+
+  <p style="margin-bottom: 0;">
+    We recognise the systemic inequalities that
+    persist within academia and society, and are
+    committed to challenging these through our
+    research and actions.
+    Guided by <strong>rigour, integrity and
+    continuous learning</strong>, we aim to
+    advance meaningful science to drive meaningful change for both nature and people.
+  </p>
+
+</section>
+
 ## Current Members
 
 <div class="team-member">
