@@ -143,9 +143,7 @@ permalink: /about/
     
     <p> Rather than being constrained by disciplinary boundaries, I begin with the problem and draw on ecology, environmental science, social sciences, and public health to address it. Through interdisciplinary research and collaboration, we aim to generate scientific evidence that informs effective, equitable, and locally relevant action for people and nature.
     </p>
-
-  </section>
-
+    </section>
 
   <figure class="about-photo">
 
@@ -160,10 +158,9 @@ permalink: /about/
       mangroves, baking in the Australian desert,
       or pretending not to get lost in the temperate forests and mountains.
     </figcaption>
-
-  </figure>
-
-
+    
+    </figure>
+    
   <section>
 
     <h2>Research Across Ecosystems and Societies</h2>
@@ -216,17 +213,12 @@ permalink: /about/
 
   </section>
 
-
   <section class="about-highlight">
 
     <h2>Connecting Science with Action</h2>
 
     <p>
-      I believe scientific research should also inform decisions extending beyond academia.
-    </p>
-
-    <p>
-      My research has been cited in policy documents, for example,
+      I believe scientific research should also inform decisions extending beyond academia. My research has been cited in policy documents, for example,
       by the Singapore Government, World Bank and
       United Nations, reflecting its local-to-global relevance.
     </p>
@@ -254,39 +246,48 @@ permalink: /about/
           target="_blank" rel="noopener noreferrer">
           Valdez et al., 2024</a>).
     </p>
-
   </section>
 
-  <section>
+ 
+<section>
 
-    <h2>Beyond Research</h2>
+  <h2>Beyond Research</h2>
 
-    <div class="about-personal">
+  <div class="about-personal">
 
-      <div>
+    <p>
+      My life extends beyond my office door. I love to
+      travel, especially to remote ecosystems where I
+      can experience nature on the edge, and biodiversity
+      up close. So don't be surprised if my out-of-office
+      reply includes a GPS coordinate! That said, I'm
+      equally content being a couch potato with a great
+      book or fiddling with some woodwork or upcycling
+      project.
+      <em>Balance, after all, is a science too ;)</em>
+    </p>
 
-        <p>
-          My life extends beyond my office door. I love to travel, especially to remote ecosystems where I can experience nature on the edge, and biodiversity up close. So don’t be surprised if my out-of-office reply includes a GPS coordinate! That said, I’m equally content being a couch potato with a great book or fiddling with some woodwork or upcycling project. <em>Balance, after all, is a science too ;) </em>
-        </p>
+    <figure class="about-personal-photo">
 
-        </div>
+      <img
+        src="{{ '/assets/img/wolverine.jpg' | relative_url }}"
+        alt="Wolverine observed foraging in the wild"
+        loading="lazy">
 
-      <figure>
+      <figcaption class="about-caption">
+        One of my happiest moments—observing a wolverine
+        forage in the wild. Spotting one is incredibly
+        rare, and I still can't believe we were lucky
+        enough to witness it!
+        Photo credit: Benjamin Oh.
+      </figcaption>
 
-        <img
-          src="{{ '/assets/img/wolverine.jpg' | relative_url }}"
-          alt="Wolverine observed foraging in the wild"
-          loading="lazy">
+    </figure>
 
-        <figcaption class="about-caption">
-            One of my happiest moments—observing a wolverine forage in the wild. Spotting one is incredibly rare, and I still can't believe we were lucky enough to witness it! Photo credit: Benjamin Oh.
-        </figcaption>
+  </div>
 
-      </figure>
+</section>
 
-    </div>
-
-  </section>
 
   <div class="about-links">
 
