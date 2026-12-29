@@ -64,7 +64,7 @@ permalink: /about/
 }
 
 .about-highlight {
-  background: #EDF2EA;
+  background: #DCE8D8;
   border-left: 4px solid #6D896B;
   border-radius: 6px;
   padding: 25px;
