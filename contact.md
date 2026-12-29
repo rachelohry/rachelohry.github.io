@@ -1,6 +1,8 @@
 ---
 layout: page
 title: Contact 
+subtitle: 
+permalink:
 ---
 
 ![Profile Rachel](https://raw.githubusercontent.com/rachelohry/rachelohry.github.io/master/assets/img/profile_rachel.png)
