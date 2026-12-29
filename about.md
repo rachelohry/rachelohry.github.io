@@ -74,18 +74,33 @@ permalink: /about/
   margin-top: 0;
 }
 
+
+/* Beyond Research: text above photograph */
 .about-personal {
-  display: grid;
-  grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
-  gap: 25px;
-  align-items: start;
+  display: block;
   margin: 25px 0;
 }
 
-.about-personal img {
+/* Photograph beneath text */
+.about-personal-photo {
+  margin: 20px 0 0;
+  text-align: center;
+}
+
+.about-personal-photo img {
+  display: block;
   width: 100%;
   height: auto;
   border-radius: 8px;
+}
+
+/* Photograph caption */
+.about-personal-photo .about-caption {
+  margin-top: 10px;
+  font-size: 0.85rem;
+  color: #68756B;
+  line-height: 1.5;
+  text-align: center;
 }
 
 .about-links {
