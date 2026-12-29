@@ -148,15 +148,14 @@ permalink: /about/
 
     <p class="about-lead">
     <p> We live in a time marked by the convergence of global challenges relating to environmental change, biodiversity loss, and deteriorating human health. Rooted in complex relationships between people and nature, these interconnected challenges often involve uncertainty, competing priorities and difficult trade-offs. 
-    /p>
+    </p>
     
     <p> My research seeks to understand how environmental and biodiversity change shape human health and wellbeing, how people's experiences and decisions influence nature, and how we can develop solutions that benefit both. Working across ecosystems and societies, from tropical forests and coastal environments to urban settings, I investigate how these relationships vary across ecological and sociocultural contexts. My work is motivated by the urgency to act, and by a belief that informed and inclusive strategies can drive meaningful change for both people and the planet.
-    /p>
+    </p>
     
     <p> Rather than being constrained by disciplinary boundaries, I begin with the problem and draw on ecology, environmental science, social sciences, and public health to address it. Through interdisciplinary research and collaboration, we aim to generate scientific evidence that informs effective, equitable, and locally relevant action for people and nature.
     </p>
-    </section>
-
+    
   <figure class="about-photo">
 
     <img
@@ -172,7 +171,8 @@ permalink: /about/
     </figcaption>
     
     </figure>
-    
+  </section> 
+  
   <section>
 
     <h2>Research Across Ecosystems and Societies</h2>
