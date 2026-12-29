@@ -1,13 +1,13 @@
 ---
 layout: page
 title: Research 
-subtitle: 
+subtitle: Some of our projects
 permalink: 
 ---
 
 We are committed to bridging science and action to conserve nature and advance human health. Our work spans conducting research, co-creation of strategies and policies with practitioners and decision-makers, and efforts to elevate public awareness and shift behaviour. 
 
-Grounded in real-world impact, our work is target-oriented, and we draw on a wide range of approaches as needed. Some projects highlighted below showcase this. 
+Grounded in real-world impact, our work is target-oriented, and we draw on a wide range of approaches as needed. 
 
 ### Ongoing Projects
 
