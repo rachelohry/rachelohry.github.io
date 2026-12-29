@@ -63,6 +63,36 @@ Our team works across biodiversity conservation, human–nature interactions, an
 
 <div class="team-member">
   <img class="team-photo"
+       src="{{ '/assets/img/team/Rachel.jpg' | relative_url }}"
+       alt="Portrait of Rachel Oh">
+  
+  <div class="team-info">
+    <h3>Rachel RY Oh | 胡瑞颖</h3>
+    <div class="team-role">PhD Candidate</div>
+
+    <p>
+      As an interdisciplinary environmental scientist, Rachel investigates the complex relationships between environment, biodiversity, and human health and wellbeing. She is particularly interested in understanding how biodiversity and environmental change influence human health and wellbeing, and how human experiences, nature connection, values and decisions shape conservation outcomes. Her work bridges ecological, social and health sciences to develop evidence-based, equitable solutions that benefit both people and nature. Committed to translating science into meaningful action, she collaborates across disciplines, cultures, and sectors to address pressing environmental, biodiverstiy and human health challenges. Rachel is currently based at the National University of Singapore.
+    </p>
+
+    <p>
+    <a href="https://www.linkedin.com/in/rachelohry/"
+     target="_blank" rel="noopener noreferrer">LinkedIn</a>
+     &nbsp; | &nbsp;
+     <a href="https://orcid.org/0000-0003-2716-7727"
+     target="_blank" rel="noopener noreferrer">ORCiD</a>
+     &nbsp; | &nbsp;
+     <a href="https://scholar.google.com/citations?user=E2hr2CMAAAAJ&hl=en"
+     target="_blank" rel="noopener noreferrer">Google Scholar</a>
+     &nbsp; | &nbsp;
+     <a href="https://rachelohry.github.io/"
+     target="_blank" rel="noopener noreferrer">Website</a>
+     </p>
+     
+   </div>
+</div>
+
+<div class="team-member">
+  <img class="team-photo"
        src="{{ '/assets/img/team/HannahFriedrich.JPG' | relative_url }}"
        alt="Portrait of Hannah Friedrich">
   
