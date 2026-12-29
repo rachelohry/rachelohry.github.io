@@ -68,7 +68,7 @@ Our team works across biodiversity conservation, human–nature interactions, an
   
   <div class="team-info">
     <h3>Rachel RY Oh | 胡瑞颖</h3>
-    <div class="team-role">PhD Candidate</div>
+    <div class="team-role">Research Assistant Professor</div>
 
     <p>
       As an interdisciplinary environmental scientist, Rachel investigates the complex relationships between environment, biodiversity, and human health and wellbeing. She is particularly interested in understanding how biodiversity and environmental change influence human health and wellbeing, and how human experiences, nature connection, values and decisions shape conservation outcomes. Her work bridges ecological, social and health sciences to develop evidence-based, equitable solutions that benefit both people and nature. Committed to translating science into meaningful action, she collaborates across disciplines, cultures, and sectors to address pressing environmental, biodiverstiy and human health challenges. Rachel is currently based at the National University of Singapore.
