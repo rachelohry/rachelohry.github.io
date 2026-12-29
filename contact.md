@@ -1,8 +1,8 @@
 ---
 layout: page
 title: Contact 
-subtitle: 
-permalink:
+subtitle: Curious about our work? Let's connect.
+permalink: /contact/
 ---
 
 ![Profile Rachel](https://raw.githubusercontent.com/rachelohry/rachelohry.github.io/master/assets/img/profile_rachel.png)
